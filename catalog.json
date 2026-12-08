@@ -1,0 +1,833 @@
+{
+  "source": "https://mabrooktech.com/tools",
+  "studios": [
+    {
+      "name": "PDF & Document Studio",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/",
+      "category": "pdf-documents"
+    },
+    {
+      "name": "Invoice & UAE VAT Generator",
+      "url": "https://mabrooktech.com/free-tools/invoice-generator/",
+      "category": "pdf-documents"
+    },
+    {
+      "name": "BatchPixel Image Optimizer",
+      "url": "https://mabrooktech.com/free-tools/image-optimizer/",
+      "category": "images-screenshots"
+    },
+    {
+      "name": "Screenshot & Image FX Studio",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/",
+      "category": "images-screenshots"
+    },
+    {
+      "name": "Text & Writing Studio",
+      "url": "https://mabrooktech.com/free-tools/text-studio/",
+      "category": "text-writing"
+    },
+    {
+      "name": "SEO & Marketing Studio",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/",
+      "category": "seo-marketing"
+    },
+    {
+      "name": "AI Crawler & SEO Studio",
+      "url": "https://mabrooktech.com/free-tools/ai-seo-tools/",
+      "category": "seo-marketing"
+    },
+    {
+      "name": "Ad Budget & ROAS Planner",
+      "url": "https://mabrooktech.com/free-tools/ad-budget-planner/",
+      "category": "seo-marketing"
+    },
+    {
+      "name": "Dev & Automation Studio",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/",
+      "category": "dev-utilities"
+    },
+    {
+      "name": "ScanMaster QR & Barcode",
+      "url": "https://mabrooktech.com/free-tools/qr-scanner/",
+      "category": "dev-utilities"
+    },
+    {
+      "name": "Audio & Video Studio",
+      "url": "https://mabrooktech.com/free-tools/media-studio/",
+      "category": "audio-video"
+    },
+    {
+      "name": "Calculators, IP & POS Studio",
+      "url": "https://mabrooktech.com/free-tools/calc-studio/",
+      "category": "calculators-everyday"
+    },
+    {
+      "name": "Smart Calculator Suite",
+      "url": "https://mabrooktech.com/free-tools/smart-calculator/",
+      "category": "calculators-everyday"
+    },
+    {
+      "name": "Raffle & Giveaway Picker",
+      "url": "https://mabrooktech.com/free-tools/raffle-picker/",
+      "category": "calculators-everyday"
+    }
+  ],
+  "tools": [
+    {
+      "name": "PDF Compressor & Optimizer",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-compressor",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Invoice & UAE 5% VAT Receipt Generator",
+      "url": "https://mabrooktech.com/tools/invoice-generator",
+      "category": "pdf-documents",
+      "suite": "Invoice & VAT Generator"
+    },
+    {
+      "name": "PDF Book Reader & Dual-Page Spread",
+      "url": "https://mabrooktech.com/tools/pdf-book-reader",
+      "category": "pdf-documents",
+      "suite": "PDF Books & Reading"
+    },
+    {
+      "name": "BatchPixel Studio — All-in-One Bulk Image Processor",
+      "url": "https://mabrooktech.com/free-tools/image-optimizer/",
+      "category": "images-screenshots",
+      "suite": "BatchPixel Image Optimizer"
+    },
+    {
+      "name": "Screenshot Annotator & Blur/Redact Editor",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#screenshot-annotator",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "Side-by-Side & Unified Text Diff Checker",
+      "url": "https://mabrooktech.com/free-tools/text-studio/#text-diff",
+      "category": "text-writing",
+      "suite": "Text & Writing Studio"
+    },
+    {
+      "name": "Index Doctor — Canonical, Robots & IndexNow",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/#index-doctor",
+      "category": "seo-marketing",
+      "suite": "SEO & Marketing Studio"
+    },
+    {
+      "name": "AI Crawler Governance & llms.txt Manifest Generator (GEO / AEO)",
+      "url": "https://mabrooktech.com/free-tools/ai-seo-tools/#tab-crawlers",
+      "category": "seo-marketing",
+      "suite": "AI Crawler & SEO Studio"
+    },
+    {
+      "name": "Ad Budget, Pacing & ROAS Planner",
+      "url": "https://mabrooktech.com/free-tools/ad-budget-planner/",
+      "category": "seo-marketing",
+      "suite": "Ad Budget & ROAS Planner"
+    },
+    {
+      "name": "JSON Validator, Formatter & Tree Explorer",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#json-explorer",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "ScanMaster Live Camera & Image QR / Barcode Decoder",
+      "url": "https://mabrooktech.com/free-tools/qr-scanner/#scan",
+      "category": "dev-utilities",
+      "suite": "ScanMaster QR & Barcode"
+    },
+    {
+      "name": "Voice & Screen Recorder (Mic + System Audio)",
+      "url": "https://mabrooktech.com/free-tools/media-studio/#voice-screen-recorder",
+      "category": "audio-video",
+      "suite": "Audio & Video Studio"
+    },
+    {
+      "name": "Web POS Barcode & QR Checkout Terminal",
+      "url": "https://mabrooktech.com/tools/web-pos-terminal",
+      "category": "calculators-everyday",
+      "suite": "Calculators, IP & POS Studio"
+    },
+    {
+      "name": "Standard & Scientific Calculator",
+      "url": "https://mabrooktech.com/free-tools/smart-calculator/#scientific",
+      "category": "calculators-everyday",
+      "suite": "Smart Calculator"
+    },
+    {
+      "name": "Provably Fair Giveaway & Raffle Winner Picker",
+      "url": "https://mabrooktech.com/free-tools/raffle-picker/",
+      "category": "calculators-everyday",
+      "suite": "Raffle & Giveaway Picker"
+    },
+    {
+      "name": "Medication Reminder & Pill Schedule",
+      "url": "https://mabrooktech.com/tools/medication-schedule",
+      "category": "health-education",
+      "suite": "Health & Wellness Utilities"
+    },
+    {
+      "name": "Flashcard Studio (SM-2 Spaced Study)",
+      "url": "https://mabrooktech.com/tools/flashcard-studio",
+      "category": "health-education",
+      "suite": "Education & Study Suite"
+    },
+    {
+      "name": "Unified Cloud Tools Workspace",
+      "url": "https://mabrooktech.com/tools/workspace",
+      "category": "office-cloud",
+      "suite": "MabrookTech Cloud Workspace"
+    },
+    {
+      "name": "Kanban Board with Realtime Cloud Sync",
+      "url": "https://mabrooktech.com/tools/kanban-board",
+      "category": "office-cloud",
+      "suite": "Office & Productivity"
+    },
+    {
+      "name": "PDF Book Splitter by TOC & Chapters",
+      "url": "https://mabrooktech.com/tools/pdf-book-splitter",
+      "category": "pdf-documents",
+      "suite": "PDF Books & Reading"
+    },
+    {
+      "name": "Smart Background Remover",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#bg-remover",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "ATS Resume & Cover Letter Builder",
+      "url": "https://mabrooktech.com/free-tools/text-studio/#resume-builder",
+      "category": "text-writing",
+      "suite": "Text & Writing Studio"
+    },
+    {
+      "name": "QR & Link Studio — Static & Dynamic QR",
+      "url": "https://mabrooktech.com/tools/qr-studio",
+      "category": "seo-marketing",
+      "suite": "QR & Link Studio"
+    },
+    {
+      "name": "CSV, JSON, Excel, XML, YAML & Markdown Converter",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#data-converters",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "Video Compressor, Trimmer, Rotate & Watermark",
+      "url": "https://mabrooktech.com/free-tools/media-studio/#video-editor",
+      "category": "audio-video",
+      "suite": "Audio & Video Studio"
+    },
+    {
+      "name": "What's My IP & Network Diagnostics",
+      "url": "https://mabrooktech.com/free-tools/calc-studio/#whats-my-ip",
+      "category": "calculators-everyday",
+      "suite": "Calculators, IP & POS Studio"
+    },
+    {
+      "name": "Lab Report & Prescription OCR Organizer",
+      "url": "https://mabrooktech.com/tools/lab-report-organizer",
+      "category": "health-education",
+      "suite": "Health & Wellness Utilities"
+    },
+    {
+      "name": "CSV Data Cleaner, Deduper & Pivot",
+      "url": "https://mabrooktech.com/tools/csv-data-cleaner",
+      "category": "office-cloud",
+      "suite": "Office & Productivity"
+    },
+    {
+      "name": "PDF Booklet Maker (2-Up Saddle-Stitch)",
+      "url": "https://mabrooktech.com/tools/pdf-booklet-maker",
+      "category": "pdf-documents",
+      "suite": "PDF Books & Reading"
+    },
+    {
+      "name": "PNG to WebP Converter",
+      "url": "https://mabrooktech.com/free-tools/image-optimizer/png-to-webp.html",
+      "category": "images-screenshots",
+      "suite": "BatchPixel Image Optimizer"
+    },
+    {
+      "name": "Grammar Linter, Summarizer, Paraphraser & Translator",
+      "url": "https://mabrooktech.com/free-tools/text-studio/#writing-assistant",
+      "category": "text-writing",
+      "suite": "Text & Writing Studio"
+    },
+    {
+      "name": "UTM Builder & Bulk Campaign Matrix",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/#utm-builder",
+      "category": "seo-marketing",
+      "suite": "SEO & Marketing Studio"
+    },
+    {
+      "name": "XML, HTML, CSS & JS Formatter / Minifier",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#code-formatters",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "Audio Trimmer, Fade & Format Converter",
+      "url": "https://mabrooktech.com/free-tools/media-studio/#audio-trim-convert",
+      "category": "audio-video",
+      "suite": "Audio & Video Studio"
+    },
+    {
+      "name": "Corporate Finance Suite: UAE 5% VAT, Profit Margin, Break-Even & Amortization",
+      "url": "https://mabrooktech.com/free-tools/calc-studio/#finance-calculators",
+      "category": "calculators-everyday",
+      "suite": "Calculators, IP & POS Studio"
+    },
+    {
+      "name": "Interactive Timed Quiz Builder",
+      "url": "https://mabrooktech.com/tools/quiz-builder",
+      "category": "health-education",
+      "suite": "Education & Study Suite"
+    },
+    {
+      "name": "Biometric Passport Photo & Sheet Maker",
+      "url": "https://mabrooktech.com/tools/passport-photo-maker",
+      "category": "office-cloud",
+      "suite": "Images & Print Utilities"
+    },
+    {
+      "name": "Markdown to PDF Book Typesetter",
+      "url": "https://mabrooktech.com/tools/markdown-book-maker",
+      "category": "pdf-documents",
+      "suite": "PDF Books & Reading"
+    },
+    {
+      "name": "Bulk Image Resizer",
+      "url": "https://mabrooktech.com/free-tools/image-optimizer/image-resizer.html",
+      "category": "images-screenshots",
+      "suite": "BatchPixel Image Optimizer"
+    },
+    {
+      "name": "Text Cleaner, Case Converter & Merge/Split",
+      "url": "https://mabrooktech.com/free-tools/text-studio/#text-cleaner",
+      "category": "text-writing",
+      "suite": "Text & Writing Studio"
+    },
+    {
+      "name": "Google SERP Pixel Simulator & OpenGraph Card Generator",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/#meta-preview",
+      "category": "seo-marketing",
+      "suite": "SEO & Marketing Studio"
+    },
+    {
+      "name": "Live Regex Tester & Match Highlighter",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#regex-tester",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "Video to Animated GIF & Subtitle Burn-In",
+      "url": "https://mabrooktech.com/free-tools/media-studio/#video-to-gif",
+      "category": "audio-video",
+      "suite": "Audio & Video Studio"
+    },
+    {
+      "name": "SIP Mutual Fund, Wealth Compounding & Inflation Calculator",
+      "url": "https://mabrooktech.com/free-tools/smart-calculator/#finance",
+      "category": "calculators-everyday",
+      "suite": "Smart Calculator"
+    },
+    {
+      "name": "Citation & Study Timetable Generator",
+      "url": "https://mabrooktech.com/tools/citation-generator",
+      "category": "health-education",
+      "suite": "Education & Study Suite"
+    },
+    {
+      "name": "Client-Side API & Webhook Tester",
+      "url": "https://mabrooktech.com/tools/api-webhook-tester",
+      "category": "office-cloud",
+      "suite": "Developer & Web-App Tools"
+    },
+    {
+      "name": "Amazon KDP Cover & Spine Calculator",
+      "url": "https://mabrooktech.com/tools/kdp-cover-calculator",
+      "category": "pdf-documents",
+      "suite": "PDF Books & Self-Publishing"
+    },
+    {
+      "name": "Lossless Image Optimizer",
+      "url": "https://mabrooktech.com/free-tools/image-optimizer/image-optimizer.html",
+      "category": "images-screenshots",
+      "suite": "BatchPixel Image Optimizer"
+    },
+    {
+      "name": "Line Tools & Batch Regex Find/Replace",
+      "url": "https://mabrooktech.com/free-tools/text-studio/#line-tools",
+      "category": "text-writing",
+      "suite": "Text & Writing Studio"
+    },
+    {
+      "name": "Schema.org JSON-LD Builder & Rich-Result Property Validator",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/#jsonld-generator",
+      "category": "seo-marketing",
+      "suite": "SEO & Marketing Studio"
+    },
+    {
+      "name": "JWT Decoder & Entropy Password Generator",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#jwt-security",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "Noise Reduction Filter & Waveform Visualizer",
+      "url": "https://mabrooktech.com/free-tools/media-studio/#noise-waveform",
+      "category": "audio-video",
+      "suite": "Audio & Video Studio"
+    },
+    {
+      "name": "Date Difference, GCC Business Days, World Timezone & Fuel Planner",
+      "url": "https://mabrooktech.com/free-tools/calc-studio/#health-everyday",
+      "category": "calculators-everyday",
+      "suite": "Calculators, IP & POS Studio"
+    },
+    {
+      "name": "Weekly Study & Exam Timetable Maker",
+      "url": "https://mabrooktech.com/tools/study-timetable-maker",
+      "category": "health-education",
+      "suite": "Education & Study Suite"
+    },
+    {
+      "name": "Bio-Link & Digital Business Card Builder",
+      "url": "https://mabrooktech.com/tools/bio-link-builder",
+      "category": "office-cloud",
+      "suite": "Web-App & Identity Tools"
+    },
+    {
+      "name": "PDF Book Read-Aloud Audiobook Player",
+      "url": "https://mabrooktech.com/tools/pdf-audiobook-player",
+      "category": "pdf-documents",
+      "suite": "PDF Books & Self-Publishing"
+    },
+    {
+      "name": "EXIF & Print DPI Manager",
+      "url": "https://mabrooktech.com/free-tools/image-optimizer/metadata-preservation.html",
+      "category": "images-screenshots",
+      "suite": "BatchPixel Image Optimizer"
+    },
+    {
+      "name": "Word Frequency, N-Gram & Keyword Highlighter",
+      "url": "https://mabrooktech.com/free-tools/text-studio/#word-frequency",
+      "category": "text-writing",
+      "suite": "Text & Writing Studio"
+    },
+    {
+      "name": "Live PageSpeed Insights, Core Web Vitals & HTTP Diagnostics",
+      "url": "https://mabrooktech.com/free-tools/ai-seo-tools/#tab-diagnostics",
+      "category": "seo-marketing",
+      "suite": "AI Crawler & SEO Studio"
+    },
+    {
+      "name": "Client-Side ZIP Creator & Archive Inspector",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#zip-tools",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "Audio BPM Detector & Tap-Tempo Counter",
+      "url": "https://mabrooktech.com/free-tools/media-studio/#bpm-detector",
+      "category": "audio-video",
+      "suite": "Audio & Video Studio"
+    },
+    {
+      "name": "BMI, BMR/TDEE Macros, Hydration & REM Sleep Cycle Calculator",
+      "url": "https://mabrooktech.com/free-tools/smart-calculator/#health",
+      "category": "calculators-everyday",
+      "suite": "Smart Calculator"
+    },
+    {
+      "name": "Intermittent Fasting & Meal Logger",
+      "url": "https://mabrooktech.com/tools/fasting-meal-tracker",
+      "category": "health-education",
+      "suite": "Health & Wellness Utilities"
+    },
+    {
+      "name": "Expense & Receipt OCR Tracker",
+      "url": "https://mabrooktech.com/tools/expense-receipt-tracker",
+      "category": "office-cloud",
+      "suite": "Office & Billing Suite"
+    },
+    {
+      "name": "Document & Book Scan Enhancer to PDF",
+      "url": "https://mabrooktech.com/tools/pdf-scan-enhancer",
+      "category": "pdf-documents",
+      "suite": "PDF Books & Self-Publishing"
+    },
+    {
+      "name": "Batch Watermark & Rename Studio",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#batch-watermark-rename",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "Text-to-Speech (TTS) & Speech-to-Text (STT) Studio",
+      "url": "https://mabrooktech.com/free-tools/text-studio/#speech-studio",
+      "category": "text-writing",
+      "suite": "Text & Writing Studio"
+    },
+    {
+      "name": "On-Page SEO Audit, Headings Outline & Link Extractor",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/#seo-audit",
+      "category": "seo-marketing",
+      "suite": "SEO & Marketing Studio"
+    },
+    {
+      "name": "DNS, WHOIS/RDAP & SSL/TLS Check Utility",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#network-dns",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "MP3 ID3 Tag Inspector & Cover Art Editor",
+      "url": "https://mabrooktech.com/free-tools/media-studio/#mp3-tag-editor",
+      "category": "audio-video",
+      "suite": "Audio & Video Studio"
+    },
+    {
+      "name": "Focus Timer, Pomodoro & Multi-Lap Stopwatch",
+      "url": "https://mabrooktech.com/free-tools/calc-studio/#timer-pomodoro",
+      "category": "calculators-everyday",
+      "suite": "Calculators, IP & POS Studio"
+    },
+    {
+      "name": "Workout Split & 1RM Strength Logger",
+      "url": "https://mabrooktech.com/tools/workout-1rm-logger",
+      "category": "health-education",
+      "suite": "Health & Wellness Utilities"
+    },
+    {
+      "name": "Global Timezone Meeting Overlap Tool",
+      "url": "https://mabrooktech.com/tools/timezone-meeting-planner",
+      "category": "office-cloud",
+      "suite": "Global Collaboration"
+    },
+    {
+      "name": "Permanent Rasterized PDF Redactor",
+      "url": "https://mabrooktech.com/tools/pdf-redactor",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Security"
+    },
+    {
+      "name": "Image-to-Text OCR Extractor",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#image-ocr",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "Markdown Slides Deck Builder",
+      "url": "https://mabrooktech.com/free-tools/text-studio/#markdown-slides",
+      "category": "text-writing",
+      "suite": "Text & Writing Studio"
+    },
+    {
+      "name": "Keyword Density & Readability Scorer",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/#keyword-readability",
+      "category": "seo-marketing",
+      "suite": "SEO & Marketing Studio"
+    },
+    {
+      "name": "Visual Workflow & Automation Builder",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#workflow-builder",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "Karaoke Vocal Reducer",
+      "url": "https://mabrooktech.com/free-tools/media-studio/#karaoke-maker",
+      "category": "audio-video",
+      "suite": "Audio & Video Studio"
+    },
+    {
+      "name": "Interactive Graphing Calculator",
+      "url": "https://mabrooktech.com/free-tools/smart-calculator/#graphing",
+      "category": "calculators-everyday",
+      "suite": "Smart Calculator"
+    },
+    {
+      "name": "Circadian Sleep & Wake Cycle Planner",
+      "url": "https://mabrooktech.com/tools/sleep-cycle-planner",
+      "category": "health-education",
+      "suite": "Health & Wellness Utilities"
+    },
+    {
+      "name": "SRT, VTT & Transcript Subtitle Editor",
+      "url": "https://mabrooktech.com/tools/srt-vtt-subtitle-editor",
+      "category": "office-cloud",
+      "suite": "Creators & Video Utilities"
+    },
+    {
+      "name": "PDF Merge & Split",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-merge-split",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Image Color Picker & Palette Extractor",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#color-picker",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "Bulk XML Sitemap Generator & Crawl Priority Builder",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/#sitemap-robots",
+      "category": "seo-marketing",
+      "suite": "SEO & Marketing Studio"
+    },
+    {
+      "name": "Bulk UUID, NanoID, Slug & 1D Barcode Generator",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#id-barcode",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "Unit Converter",
+      "url": "https://mabrooktech.com/free-tools/smart-calculator/#unit",
+      "category": "calculators-everyday",
+      "suite": "Smart Calculator"
+    },
+    {
+      "name": "IELTS & TOEFL Timed Essay Trainer",
+      "url": "https://mabrooktech.com/tools/ielts-writing-timer",
+      "category": "health-education",
+      "suite": "Education & Exam Prep"
+    },
+    {
+      "name": "Counter Standee & Google Review QR Maker",
+      "url": "https://mabrooktech.com/tools/qr-standee",
+      "category": "office-cloud",
+      "suite": "Creators & Retail Marketing"
+    },
+    {
+      "name": "PDF Converter (Word, Excel, Slides & Images)",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-converter",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Image to Base64 & Raster-to-SVG Vectorizer",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#svg-base64",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "Social Content Scheduler & YouTube Summarizer",
+      "url": "https://mabrooktech.com/free-tools/seo-studio/#social-youtube",
+      "category": "seo-marketing",
+      "suite": "SEO & Marketing Studio"
+    },
+    {
+      "name": "Visual CSS Playground (Gradient, Shadow, Flex, Grid)",
+      "url": "https://mabrooktech.com/free-tools/dev-studio/#css-generators",
+      "category": "dev-utilities",
+      "suite": "Dev & Automation Studio"
+    },
+    {
+      "name": "Live Currency Converter",
+      "url": "https://mabrooktech.com/free-tools/smart-calculator/#currency",
+      "category": "calculators-everyday",
+      "suite": "Smart Calculator"
+    },
+    {
+      "name": "WPM Typing Speed & Code Trainer",
+      "url": "https://mabrooktech.com/tools/typing-speed-trainer",
+      "category": "health-education",
+      "suite": "Education & Exam Prep"
+    },
+    {
+      "name": "GDPR, CCPA & UAE Privacy Policy Maker",
+      "url": "https://mabrooktech.com/tools/privacy-policy-generator",
+      "category": "office-cloud",
+      "suite": "Web-App Compliance Tools"
+    },
+    {
+      "name": "PDF & Document OCR",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-ocr",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Collage & Animated GIF / Slideshow Maker",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#collage-slideshow",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "Programmer Binary, Octal, Decimal & Hex Base Converter",
+      "url": "https://mabrooktech.com/free-tools/smart-calculator/#programming",
+      "category": "dev-utilities",
+      "suite": "Smart Calculator · Dev Mode"
+    },
+    {
+      "name": "AI Project Cost & Scope Estimator",
+      "url": "https://mabrooktech.com/get-quote",
+      "category": "calculators-everyday",
+      "suite": "MabrookTech Advisory"
+    },
+    {
+      "name": "LaTeX Math Renderer to PNG, SVG & PDF",
+      "url": "https://mabrooktech.com/tools/latex-equation-renderer",
+      "category": "health-education",
+      "suite": "Education & Exam Prep"
+    },
+    {
+      "name": "Daily Time-Block Planner & Goals",
+      "url": "https://mabrooktech.com/tools/daily-planner",
+      "category": "office-cloud",
+      "suite": "Productivity & Task OS"
+    },
+    {
+      "name": "PDF e-Signer",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-esign",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Meme & Branded Avatar Generator",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#meme-avatar",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "Freelance Rate & Global Tax Estimator",
+      "url": "https://mabrooktech.com/tools/freelance-tax-calculator",
+      "category": "calculators-everyday",
+      "suite": "Global Freelance & Finance"
+    },
+    {
+      "name": "Habit Streak & Routine Tracker",
+      "url": "https://mabrooktech.com/tools/habit-tracker",
+      "category": "health-education",
+      "suite": "Habits, Focus & Routines"
+    },
+    {
+      "name": "PDF Annotator & Redactor",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-annotator",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Creative Image FX & Fractal Art Generator",
+      "url": "https://mabrooktech.com/free-tools/screenshot-studio/#artistic-fx",
+      "category": "images-screenshots",
+      "suite": "Screenshot & Image FX Studio"
+    },
+    {
+      "name": "SaaS Metrics, LTV:CAC & Runway Modeler",
+      "url": "https://mabrooktech.com/tools/saas-metrics-calculator",
+      "category": "calculators-everyday",
+      "suite": "Global Freelance & Finance"
+    },
+    {
+      "name": "PDF Form Filler (AcroForm)",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-form-filler",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "E-Commerce Break-Even ROAS Simulator",
+      "url": "https://mabrooktech.com/tools/ecommerce-roas-simulator",
+      "category": "calculators-everyday",
+      "suite": "Global Freelance & Finance"
+    },
+    {
+      "name": "PDF Lock, Unlock & AES Vault",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-lock-unlock",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "UAE Gratuity & Leave Settlement Calc",
+      "url": "https://mabrooktech.com/tools/gratuity-leave-calculator",
+      "category": "calculators-everyday",
+      "suite": "Global Freelance & Finance"
+    },
+    {
+      "name": "Image to PDF Builder",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#image-to-pdf",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Zero-Based Budget & Envelope Planner",
+      "url": "https://mabrooktech.com/tools/budget-planner",
+      "category": "calculators-everyday",
+      "suite": "Personal Finance & Planning"
+    },
+    {
+      "name": "PDF Page Rotator",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-rotator",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Bills, Subscriptions & Debt Payoff",
+      "url": "https://mabrooktech.com/tools/subscription-bill-tracker",
+      "category": "calculators-everyday",
+      "suite": "Personal Finance & Planning"
+    },
+    {
+      "name": "PDF Watermarker & Stamp",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-watermarker",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Visual & Text PDF Compare",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-compare",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "PDF Metadata Editor & Deep Repair",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-metadata",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "PDF Thumbnail & Contact Sheet Generator",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-thumbnails",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Professional Certificate PDF Generator",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#certificate-pdf",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "PDF Page Organizer & Reorder",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-organize",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Crop & Trim PDF Pages",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-crop",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "Add Page Numbers to PDF",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#pdf-page-numbers",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    },
+    {
+      "name": "HTML & Markdown to PDF",
+      "url": "https://mabrooktech.com/free-tools/pdf-studio/#html-to-pdf",
+      "category": "pdf-documents",
+      "suite": "PDF & Document Studio"
+    }
+  ]
+}
